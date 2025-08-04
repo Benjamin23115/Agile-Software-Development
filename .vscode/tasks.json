@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Login to AWS SSO",
+      "type": "shell",
+      "command": "aws sso login --profile ASDSS2025-Group28-user",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "List CDK stacks",
+      "type": "shell",
+      "command": "npx cdk ls",
+      "options": {
+        "cwd": "${workspaceFolder}/cdk",
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+  ]
+}

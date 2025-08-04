@@ -1,0 +1,184 @@
+stages:
+  - setup
+  - lint
+  - build
+  - test
+  - deploy
+
+default:
+  image: node:20
+
+# ——— Templates for Reuse ———
+.setup_template: &setup_template
+  image: node:20
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+
+.web_cache: &web_cache
+  cache:
+    key: "npm-${CI_COMMIT_REF_SLUG}"
+    paths:
+      - client/node_modules
+
+.cdk_cache: &cdk_cache
+  cache:
+    key: "npm-${CI_COMMIT_REF_SLUG}"
+    paths:
+      - cdk/node_modules
+
+# ——— Setup Jobs ———
+install_cdk_dependencies:
+  extends: .setup_template
+  stage: setup
+  script:
+    - echo "Installing CDK Dependencies"
+    - cd cdk
+    - npm ci
+    - echo "Finished installing CDK Dependencies"
+  <<: *cdk_cache
+  artifacts:
+    paths:
+      - cdk/node_modules
+    expire_in: 10min
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      changes:
+        - cdk/**
+
+install_web_app_dependencies:
+  extends: .setup_template
+  stage: setup
+  script:
+    - echo "Installing Web App Dependencies"
+    - cd client
+    - npm ci
+    - echo "Finished installing Web App Dependencies"
+  <<: *web_cache
+  artifacts:
+    paths:
+      - client/node_modules
+    expire_in: 10min
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      changes:
+        - client/**
+
+# ——— Lint Jobs ———
+lint_cdk:
+  extends: .setup_template
+  stage: lint
+  needs:
+    - install_cdk_dependencies
+  <<: *cdk_cache
+  script:
+    - echo "Running ESLint on CDK..."
+    - cd cdk
+    - npm run lint 
+    - echo "CDK lint passed"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      changes:
+        - cdk/**
+
+lint_web_app:
+  extends: .setup_template
+  stage: lint
+  needs:
+    - install_web_app_dependencies
+  <<: *web_cache
+  script:
+    - echo "Running ESLint & svelte-check on client..."
+    - cd client
+    - npm run lint
+    - echo "Web-app lint passed"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      changes:
+        - client/**
+
+# ——— Build Jobs ———
+check_cdk_build:
+  extends: .setup_template
+  stage: build
+  needs:
+    - install_cdk_dependencies
+  script:
+    - echo "Checking CDK Stacks..."
+    - npm install -g aws-cdk
+    - echo 'CDK Version' "$(cdk --version)"
+    - cd cdk
+    - cdk ls
+    - echo "CDK Stacks checked successfully"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      changes:
+        - cdk/**
+
+check_web_app_build:
+  extends: .setup_template
+  stage: build
+  needs:
+    - install_web_app_dependencies
+  script:
+    - echo "Building Web App..."
+    - cd client
+    - npm run build
+    - echo "App built successfully"
+  artifacts:
+    paths:
+      - client/.svelte-kit/output
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      changes:
+        - client/**
+
+# ——— Test Job ———
+test_web_app:
+  extends: .setup_template
+  stage: test
+  image: cypress/browsers:latest
+  needs:
+    - check_web_app_build
+  script:
+    - echo "Running Cypress with Mochawesome Reporter..."
+    - cd client
+    - npm ci
+    - npm install --no-save cypress-mochawesome-reporter
+    - npm run test:e2e
+  artifacts:
+    when: always
+    paths:
+      - client/cypress/reports/**/*.html
+      - client/cypress/reports/**/*.json
+      - client/cypress/screenshots
+      - client/cypress/videos
+    expire_in: 1 week
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      changes:
+        - client/**
+
+# ——— Deployment ———
+deploy_web_app:
+  extends: .setup_template
+  stage: deploy
+  needs:
+    - test_web_app
+  script:
+    - echo "Preparing GitLab Pages deployment..."
+    - mv client/dist public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      changes:
+        - client/**

@@ -1,0 +1,6932 @@
+[
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "La Tavola"
+    },
+    "Address": {
+      "S": "Hauptplatz 1"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.latavola.com"
+    },
+    "Email": {
+      "S": "info@latavola.com"
+    },
+    "Phone": {
+      "S": "+43 660 606 5505"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Wok & Roll"
+    },
+    "Address": {
+      "S": "Herrengasse 16"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.wokandroll.com"
+    },
+    "Email": {
+      "S": "info@wokandroll.com"
+    },
+    "Phone": {
+      "S": "+43 677 474 3558"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "The Green Fork"
+    },
+    "Address": {
+      "S": "Sackstraße 7"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.thegreenfork.com"
+    },
+    "Email": {
+      "S": "info@thegreenfork.com"
+    },
+    "Phone": {
+      "S": "+43 660 989 9585"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Zum Goldenen Löffel"
+    },
+    "Address": {
+      "S": "Sporgasse 22"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.zumgoldenenloeffel.com"
+    },
+    "Email": {
+      "S": "info@zumgoldenenloeffel.com"
+    },
+    "Phone": {
+      "S": "+43 678 574 6261"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Taste of Graz"
+    },
+    "Address": {
+      "S": "Jakominiplatz 9"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.tasteofgraz.com"
+    },
+    "Email": {
+      "S": "info@tasteofgraz.com"
+    },
+    "Phone": {
+      "S": "+43 660 631 0024"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Café Morgenrot"
+    },
+    "Address": {
+      "S": "Kaiser-Josef-Platz 10"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.cafémorgenrot.com"
+    },
+    "Email": {
+      "S": "info@cafémorgenrot.com"
+    },
+    "Phone": {
+      "S": "+43 678 482 2040"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "The Cozy Bean"
+    },
+    "Address": {
+      "S": "Elisabethstraße 30"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.thecozybean.com"
+    },
+    "Email": {
+      "S": "info@thecozybean.com"
+    },
+    "Phone": {
+      "S": "+43 660 791 0673"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Urban Bites"
+    },
+    "Address": {
+      "S": "Leonhardstraße 40"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.urbanbites.com"
+    },
+    "Email": {
+      "S": "info@urbanbites.com"
+    },
+    "Phone": {
+      "S": "+43 664 462 1109"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Bella Pasta"
+    },
+    "Address": {
+      "S": "Zinzendorfgasse 20"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.bellapasta.com"
+    },
+    "Email": {
+      "S": "info@bellapasta.com"
+    },
+    "Phone": {
+      "S": "+43 676 723 2183"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Sushi Meister"
+    },
+    "Address": {
+      "S": "Universitätsplatz 3"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.sushimeister.com"
+    },
+    "Email": {
+      "S": "info@sushimeister.com"
+    },
+    "Phone": {
+      "S": "+43 664 533 5785"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Vegan Vibes"
+    },
+    "Address": {
+      "S": "Rechbauerstraße 12"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.veganvibes.com"
+    },
+    "Email": {
+      "S": "info@veganvibes.com"
+    },
+    "Phone": {
+      "S": "+43 660 615 0493"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Zum alten Fass"
+    },
+    "Address": {
+      "S": "Grazbachgasse 47"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.zumaltenfass.com"
+    },
+    "Email": {
+      "S": "info@zumaltenfass.com"
+    },
+    "Phone": {
+      "S": "+43 660 984 1263"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Bistro 8010"
+    },
+    "Address": {
+      "S": "Schmiedgasse 5"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.bistro8010.com"
+    },
+    "Email": {
+      "S": "info@bistro8010.com"
+    },
+    "Phone": {
+      "S": "+43 680 547 1960"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Flavors of India"
+    },
+    "Address": {
+      "S": "Burggasse 15"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.flavorsofindia.com"
+    },
+    "Email": {
+      "S": "info@flavorsofindia.com"
+    },
+    "Phone": {
+      "S": "+43 678 958 5894"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Petit Paris"
+    },
+    "Address": {
+      "S": "Neutorgasse 46"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.petitparis.com"
+    },
+    "Email": {
+      "S": "info@petitparis.com"
+    },
+    "Phone": {
+      "S": "+43 664 535 6403"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "El Toro Loco"
+    },
+    "Address": {
+      "S": "Griesplatz 8"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.eltoroloco.com"
+    },
+    "Email": {
+      "S": "info@eltoroloco.com"
+    },
+    "Phone": {
+      "S": "+43 677 951 2735"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Pho Real"
+    },
+    "Address": {
+      "S": "Annenstraße 14"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.phoreal.com"
+    },
+    "Email": {
+      "S": "info@phoreal.com"
+    },
+    "Phone": {
+      "S": "+43 680 644 1935"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Backhaus Graz"
+    },
+    "Address": {
+      "S": "Lendplatz 33"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.backhausgraz.com"
+    },
+    "Email": {
+      "S": "info@backhausgraz.com"
+    },
+    "Phone": {
+      "S": "+43 677 324 5103"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Burger Himmel"
+    },
+    "Address": {
+      "S": "Hauptstraße 17"
+    },
+    "PLZ": {
+      "N": "8077"
+    },
+    "City": {
+      "S": "Gössendorf"
+    },
+    "Website": {
+      "S": "https://www.burgerhimmel.com"
+    },
+    "Email": {
+      "S": "info@burgerhimmel.com"
+    },
+    "Phone": {
+      "S": "+43 678 442 1732"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Nudelbar"
+    },
+    "Address": {
+      "S": "Hauptstraße 85"
+    },
+    "PLZ": {
+      "N": "8073"
+    },
+    "City": {
+      "S": "Feldkirchen bei Graz"
+    },
+    "Website": {
+      "S": "https://www.nudelbar.com"
+    },
+    "Email": {
+      "S": "info@nudelbar.com"
+    },
+    "Phone": {
+      "S": "+43 676 061 7926"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Curry & Co"
+    },
+    "Address": {
+      "S": "Triester Straße 50"
+    },
+    "PLZ": {
+      "N": "8073"
+    },
+    "City": {
+      "S": "Feldkirchen bei Graz"
+    },
+    "Website": {
+      "S": "https://www.curryandco.com"
+    },
+    "Email": {
+      "S": "info@curryandco.com"
+    },
+    "Phone": {
+      "S": "+43 660 573 8503"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Casa Verde"
+    },
+    "Address": {
+      "S": "Hauptplatz 1"
+    },
+    "PLZ": {
+      "N": "8101"
+    },
+    "City": {
+      "S": "Gratkorn"
+    },
+    "Website": {
+      "S": "https://www.casaverde.com"
+    },
+    "Email": {
+      "S": "info@casaverde.com"
+    },
+    "Phone": {
+      "S": "+43 678 847 9209"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Tapas y Vino"
+    },
+    "Address": {
+      "S": "Bahnhofstraße 8"
+    },
+    "PLZ": {
+      "N": "8101"
+    },
+    "City": {
+      "S": "Gratkorn"
+    },
+    "Website": {
+      "S": "https://www.tapasyvino.com"
+    },
+    "Email": {
+      "S": "info@tapasyvino.com"
+    },
+    "Phone": {
+      "S": "+43 660 872 4201"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "The Breakfast Club"
+    },
+    "Address": {
+      "S": "Hauptstraße 25"
+    },
+    "PLZ": {
+      "N": "8111"
+    },
+    "City": {
+      "S": "Judendorf-Straßengel"
+    },
+    "Website": {
+      "S": "https://www.thebreakfastclub.com"
+    },
+    "Email": {
+      "S": "info@thebreakfastclub.com"
+    },
+    "Phone": {
+      "S": "+43 677 530 1531"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Falafel Fusion"
+    },
+    "Address": {
+      "S": "Kirchplatz 2"
+    },
+    "PLZ": {
+      "N": "8111"
+    },
+    "City": {
+      "S": "Judendorf-Straßengel"
+    },
+    "Website": {
+      "S": "https://www.falafelfusion.com"
+    },
+    "Email": {
+      "S": "info@falafelfusion.com"
+    },
+    "Phone": {
+      "S": "+43 664 233 8215"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Gasthaus Waldblick"
+    },
+    "Address": {
+      "S": "Hauptplatz 3"
+    },
+    "PLZ": {
+      "N": "8120"
+    },
+    "City": {
+      "S": "Peggau"
+    },
+    "Website": {
+      "S": "https://www.gasthauswaldblick.com"
+    },
+    "Email": {
+      "S": "info@gasthauswaldblick.com"
+    },
+    "Phone": {
+      "S": "+43 677 022 7205"
+    },
+    "Description": {
+      "BOOL": true
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Oregano & Olive"
+    },
+    "Address": {
+      "S": "Bahnhofstraße 5"
+    },
+    "PLZ": {
+      "N": "8120"
+    },
+    "City": {
+      "S": "Peggau"
+    },
+    "Website": {
+      "S": "https://www.oreganoandolive.com"
+    },
+    "Email": {
+      "S": "info@oreganoandolive.com"
+    },
+    "Phone": {
+      "S": "+43 664 697 9901"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Streetfood Graz"
+    },
+    "Address": {
+      "S": "Hauptstraße 10"
+    },
+    "PLZ": {
+      "N": "8130"
+    },
+    "City": {
+      "S": "Frohnleiten"
+    },
+    "Website": {
+      "S": "https://www.streetfoodgraz.com"
+    },
+    "Email": {
+      "S": "info@streetfoodgraz.com"
+    },
+    "Phone": {
+      "S": "+43 678 572 2097"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Kaiser's Küche"
+    },
+    "Address": {
+      "S": "Bahnhofstraße 15"
+    },
+    "PLZ": {
+      "N": "8130"
+    },
+    "City": {
+      "S": "Frohnleiten"
+    },
+    "Website": {
+      "S": "https://www.kaiser'skueche.com"
+    },
+    "Email": {
+      "S": "info@kaiser'skueche.com"
+    },
+    "Phone": {
+      "S": "+43 676 251 7991"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Restaurant"
+    },
+    "Name": {
+      "S": "Dolce Vita"
+    },
+    "Address": {
+      "S": "Hauptplatz 6"
+    },
+    "PLZ": {
+      "N": "8160"
+    },
+    "City": {
+      "S": "Weiz"
+    },
+    "Website": {
+      "S": "https://www.dolcevita.com"
+    },
+    "Email": {
+      "S": "info@dolcevita.com"
+    },
+    "Phone": {
+      "S": "+43 677 684 1192"
+    },
+    "Description": {
+      "BOOL": false
+    },
+    "Takeaway/Delivery": {
+      "BOOL": false
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "FitFactory Graz"
+    },
+    "Address": {
+      "S": "Mariahilferstraße 19"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.fitfactorygraz.com"
+    },
+    "Email": {
+      "S": "contact@fitfactorygraz.com"
+    },
+    "Phone": {
+      "S": "+43 664 042 8566"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "CrossFit, Yoga"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "PowerZone"
+    },
+    "Address": {
+      "S": "Volksgartenstraße 6"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.powerzone.com"
+    },
+    "Email": {
+      "S": "contact@powerzone.com"
+    },
+    "Phone": {
+      "S": "+43 677 362 5882"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Zumba, Strength Training"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "The Strength Lab"
+    },
+    "Address": {
+      "S": "Eggenberger Allee 90"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.thestrengthlab.com"
+    },
+    "Email": {
+      "S": "contact@thestrengthlab.com"
+    },
+    "Phone": {
+      "S": "+43 678 245 1963"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "Spinning, Pilates"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Basic"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "CoreFit"
+    },
+    "Address": {
+      "S": "Keplerstraße 92"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.corefit.com"
+    },
+    "Email": {
+      "S": "contact@corefit.com"
+    },
+    "Phone": {
+      "S": "+43 678 945 1961"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Spinning, Pilates"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Graz Athletic Club"
+    },
+    "Address": {
+      "S": "Waagner-Biro-Straße 100"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.grazathleticclub.com"
+    },
+    "Email": {
+      "S": "contact@grazathleticclub.com"
+    },
+    "Phone": {
+      "S": "+43 676 076 7412"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "CrossFit, Yoga"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Iron Temple"
+    },
+    "Address": {
+      "S": "Triester Straße 120"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.irontemple.com"
+    },
+    "Email": {
+      "S": "contact@irontemple.com"
+    },
+    "Phone": {
+      "S": "+43 680 149 6530"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "Spinning, Pilates"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Flex & Flow"
+    },
+    "Address": {
+      "S": "Don Bosco Weg 7"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.flexandflow.com"
+    },
+    "Email": {
+      "S": "contact@flexandflow.com"
+    },
+    "Phone": {
+      "S": "+43 680 808 0364"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "HIIT"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "BodyWorks"
+    },
+    "Address": {
+      "S": "Puntigamer Straße 82"
+    },
+    "PLZ": {
+      "N": "8055"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.bodyworks.com"
+    },
+    "Email": {
+      "S": "contact@bodyworks.com"
+    },
+    "Phone": {
+      "S": "+43 660 294 9992"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Yoga, HIIT"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "FitGarage"
+    },
+    "Address": {
+      "S": "Liebenauer Hauptstraße 2"
+    },
+    "PLZ": {
+      "N": "8041"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.fitgarage.com"
+    },
+    "Email": {
+      "S": "contact@fitgarage.com"
+    },
+    "Phone": {
+      "S": "+43 677 885 3078"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "CrossFit, Yoga"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Basic"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "PulsePoint"
+    },
+    "Address": {
+      "S": "Münzgrabenstraße 84"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.pulsepoint.com"
+    },
+    "Email": {
+      "S": "contact@pulsepoint.com"
+    },
+    "Phone": {
+      "S": "+43 676 942 5126"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "CrossFit, Yoga"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "MuscleMind"
+    },
+    "Address": {
+      "S": "Petersgasse 136"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.musclemind.com"
+    },
+    "Email": {
+      "S": "contact@musclemind.com"
+    },
+    "Phone": {
+      "S": "+43 677 316 4387"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Spinning, Pilates"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Basic"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "TrainStation"
+    },
+    "Address": {
+      "S": "St. Peter Hauptstraße 85"
+    },
+    "PLZ": {
+      "N": "8042"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.trainstation.com"
+    },
+    "Email": {
+      "S": "contact@trainstation.com"
+    },
+    "Phone": {
+      "S": "+43 664 273 4264"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "HIIT"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "The Gym Loft"
+    },
+    "Address": {
+      "S": "Plüddemanngasse 123"
+    },
+    "PLZ": {
+      "N": "8042"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.thegymloft.com"
+    },
+    "Email": {
+      "S": "contact@thegymloft.com"
+    },
+    "Phone": {
+      "S": "+43 680 970 6884"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Yoga, HIIT"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Urban Fitness"
+    },
+    "Address": {
+      "S": "Mariatroster Straße 204"
+    },
+    "PLZ": {
+      "N": "8044"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.urbanfitness.com"
+    },
+    "Email": {
+      "S": "contact@urbanfitness.com"
+    },
+    "Phone": {
+      "S": "+43 678 215 6374"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Spinning, Pilates"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Alpha Athletics"
+    },
+    "Address": {
+      "S": "Riesstraße 50"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.alphaathletics.com"
+    },
+    "Email": {
+      "S": "contact@alphaathletics.com"
+    },
+    "Phone": {
+      "S": "+43 660 975 4039"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Spinning, Pilates"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "HIIT Haus"
+    },
+    "Address": {
+      "S": "Andritzer Reichsstraße 110"
+    },
+    "PLZ": {
+      "N": "8046"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.hiithaus.com"
+    },
+    "Email": {
+      "S": "contact@hiithaus.com"
+    },
+    "Phone": {
+      "S": "+43 677 276 7651"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Zumba, Strength Training"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Stronghold"
+    },
+    "Address": {
+      "S": "Stattegger Straße 31"
+    },
+    "PLZ": {
+      "N": "8045"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.stronghold.com"
+    },
+    "Email": {
+      "S": "contact@stronghold.com"
+    },
+    "Phone": {
+      "S": "+43 680 317 4532"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "CrossFit, Yoga"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Lift & Learn"
+    },
+    "Address": {
+      "S": "Weinzöttlstraße 16"
+    },
+    "PLZ": {
+      "N": "8045"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.liftandlearn.com"
+    },
+    "Email": {
+      "S": "contact@liftandlearn.com"
+    },
+    "Phone": {
+      "S": "+43 678 036 0313"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "HIIT"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Sweat Society"
+    },
+    "Address": {
+      "S": "Göstinger Straße 150"
+    },
+    "PLZ": {
+      "N": "8051"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.sweatsociety.com"
+    },
+    "Email": {
+      "S": "contact@sweatsociety.com"
+    },
+    "Phone": {
+      "S": "+43 680 225 2715"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "Yoga, HIIT"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Graz Gym Co."
+    },
+    "Address": {
+      "S": "Wiener Straße 331"
+    },
+    "PLZ": {
+      "N": "8051"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.grazgymco..com"
+    },
+    "Email": {
+      "S": "contact@grazgymco..com"
+    },
+    "Phone": {
+      "S": "+43 660 956 2935"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "HIIT"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Performance Lab"
+    },
+    "Address": {
+      "S": "Peter-Tunner-Gasse 17"
+    },
+    "PLZ": {
+      "N": "8700"
+    },
+    "City": {
+      "S": "Leoben"
+    },
+    "Website": {
+      "S": "https://www.performancelab.com"
+    },
+    "Email": {
+      "S": "contact@performancelab.com"
+    },
+    "Phone": {
+      "S": "+43 677 185 6866"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "CrossFit, Yoga"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Basic"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "ZenFit"
+    },
+    "Address": {
+      "S": "Hauptstraße 68"
+    },
+    "PLZ": {
+      "N": "8401"
+    },
+    "City": {
+      "S": "Kalsdorf bei Graz"
+    },
+    "Website": {
+      "S": "https://www.zenfit.com"
+    },
+    "Email": {
+      "S": "contact@zenfit.com"
+    },
+    "Phone": {
+      "S": "+43 680 284 7720"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "HIIT"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Basic"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Next Level Fitness"
+    },
+    "Address": {
+      "S": "Bahnhofstraße 3"
+    },
+    "PLZ": {
+      "N": "8401"
+    },
+    "City": {
+      "S": "Kalsdorf bei Graz"
+    },
+    "Website": {
+      "S": "https://www.nextlevelfitness.com"
+    },
+    "Email": {
+      "S": "contact@nextlevelfitness.com"
+    },
+    "Phone": {
+      "S": "+43 680 758 4329"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Spinning, Pilates"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Iron & Ice"
+    },
+    "Address": {
+      "S": "Grazer Straße 15"
+    },
+    "PLZ": {
+      "N": "8430"
+    },
+    "City": {
+      "S": "Leibnitz"
+    },
+    "Website": {
+      "S": "https://www.ironandice.com"
+    },
+    "Email": {
+      "S": "contact@ironandice.com"
+    },
+    "Phone": {
+      "S": "+43 678 159 5432"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "Zumba, Strength Training"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "CrossCore Graz"
+    },
+    "Address": {
+      "S": "Hauptplatz 10"
+    },
+    "PLZ": {
+      "N": "8430"
+    },
+    "City": {
+      "S": "Leibnitz"
+    },
+    "Website": {
+      "S": "https://www.crosscoregraz.com"
+    },
+    "Email": {
+      "S": "contact@crosscoregraz.com"
+    },
+    "Phone": {
+      "S": "+43 678 919 8197"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "Spinning, Pilates"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "FitNest"
+    },
+    "Address": {
+      "S": "Hauptstraße 22"
+    },
+    "PLZ": {
+      "N": "8075"
+    },
+    "City": {
+      "S": "Hart bei Graz"
+    },
+    "Website": {
+      "S": "https://www.fitnest.com"
+    },
+    "Email": {
+      "S": "contact@fitnest.com"
+    },
+    "Phone": {
+      "S": "+43 677 081 6525"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "CrossFit, Yoga"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Barbell Club"
+    },
+    "Address": {
+      "S": "Pachern-Hauptstraße 95"
+    },
+    "PLZ": {
+      "N": "8075"
+    },
+    "City": {
+      "S": "Hart bei Graz"
+    },
+    "Website": {
+      "S": "https://www.barbellclub.com"
+    },
+    "Email": {
+      "S": "contact@barbellclub.com"
+    },
+    "Phone": {
+      "S": "+43 676 263 9443"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "Yoga, HIIT"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "Move Studio"
+    },
+    "Address": {
+      "S": "Hauptstraße 44"
+    },
+    "PLZ": {
+      "N": "8141"
+    },
+    "City": {
+      "S": "Unterpremstätten"
+    },
+    "Website": {
+      "S": "https://www.movestudio.com"
+    },
+    "Email": {
+      "S": "contact@movestudio.com"
+    },
+    "Phone": {
+      "S": "+43 678 306 9362"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "CrossFit, Yoga"
+    },
+    "Free Trial": {
+      "BOOL": false
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Basic"
+    },
+    "Personal Training": {
+      "BOOL": true
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "BeastMode"
+    },
+    "Address": {
+      "S": "Bahnhofstraße 12"
+    },
+    "PLZ": {
+      "N": "8141"
+    },
+    "City": {
+      "S": "Unterpremstätten"
+    },
+    "Website": {
+      "S": "https://www.beastmode.com"
+    },
+    "Email": {
+      "S": "contact@beastmode.com"
+    },
+    "Phone": {
+      "S": "+43 676 380 5953"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": false
+    },
+    "Classes Offered": {
+      "S": "Yoga, HIIT"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": false
+    },
+    "Sauna/Wellness": {
+      "BOOL": true
+    },
+    "Equipment Variety": {
+      "S": "Extensive"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": false
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Gym"
+    },
+    "Name": {
+      "S": "WellnessWerk"
+    },
+    "Address": {
+      "S": "Kirchplatz 9"
+    },
+    "PLZ": {
+      "N": "8077"
+    },
+    "City": {
+      "S": "Gössendorf"
+    },
+    "Website": {
+      "S": "https://www.wellnesswerk.com"
+    },
+    "Email": {
+      "S": "contact@wellnesswerk.com"
+    },
+    "Phone": {
+      "S": "+43 676 3822 5953"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "NULL": true
+    },
+    "Trainers Available": {
+      "BOOL": true
+    },
+    "Classes Offered": {
+      "S": "CrossFit, Yoga"
+    },
+    "Free Trial": {
+      "BOOL": true
+    },
+    "Membership Required": {
+      "BOOL": true
+    },
+    "Sauna/Wellness": {
+      "BOOL": false
+    },
+    "Equipment Variety": {
+      "S": "Standard"
+    },
+    "Personal Training": {
+      "BOOL": false
+    },
+    "Childcare On-Site": {
+      "BOOL": true
+    },
+    "Internet Speed": {
+      "NULL": true
+    },
+    "Meeting Rooms": {
+      "NULL": true
+    },
+    "Opening Hours": {
+      "NULL": true
+    },
+    "Kitchen": {
+      "NULL": true
+    },
+    "Seating Type": {
+      "NULL": true
+    },
+    "Community Activities": {
+      "NULL": true
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "WorkNest Graz"
+    },
+    "Address": {
+      "S": "Annenstraße 19"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.worknest-graz.com"
+    },
+    "Email": {
+      "S": "contact@worknest-graz.com"
+    },
+    "Phone": {
+      "S": "+43 676 147 4034"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "100 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "3"
+    },
+    "Opening Hours": {
+      "S": "00:00-23:59"
+    },
+    "Kitchen": {
+      "S": "Shared kitchenette"
+    },
+    "Seating Type": {
+      "S": "Flexible Seating"
+    },
+    "Community Activities": {
+      "S": "Startup Pitches\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "The Hive"
+    },
+    "Address": {
+      "S": "Dietrichsteinplatz 15"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.the-hive.com"
+    },
+    "Email": {
+      "S": "contact@the-hive.com"
+    },
+    "Phone": {
+      "S": "+43 676 008 6370"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "1 Gbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "Networking Events\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "OpenSpace 8010"
+    },
+    "Address": {
+      "S": "Eggenberger Allee 90"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.openspace-8010.com"
+    },
+    "Email": {
+      "S": "contact@openspace-8010.com"
+    },
+    "Phone": {
+      "S": "+43 664 947 6974"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "250 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "1"
+    },
+    "Opening Hours": {
+      "S": "Mon–Sat 09:00–20:00"
+    },
+    "Kitchen": {
+      "S": "Shared kitchenette"
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "Workshops\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Desk District"
+    },
+    "Address": {
+      "S": "Elisabethstraße 27"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.desk-district.com"
+    },
+    "Email": {
+      "S": "contact@desk-district.com"
+    },
+    "Phone": {
+      "S": "+43 680 193 2696"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "1 Gbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "00:00-23:59"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Private Office"
+    },
+    "Community Activities": {
+      "S": "Networking Events\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Cowork Central"
+    },
+    "Address": {
+      "S": "Färbergasse 3"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.cowork-central.com"
+    },
+    "Email": {
+      "S": "contact@cowork-central.com"
+    },
+    "Phone": {
+      "S": "+43 660 697 5287"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "100 Mbps"
+    },
+    "Meeting Rooms": {
+      "S": "Available on request"
+    },
+    "Opening Hours": {
+      "S": "Mon–Sat 09:00–20:00"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "Workshops\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "StartHub"
+    },
+    "Address": {
+      "S": "Gleisdorfer Gasse 1"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.starthub.com"
+    },
+    "Email": {
+      "S": "contact@starthub.com"
+    },
+    "Phone": {
+      "S": "+43 677 440 5764"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "100 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "3"
+    },
+    "Opening Hours": {
+      "S": "Mon–Sat 09:00–20:00"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Private Office"
+    },
+    "Community Activities": {
+      "S": "Networking Events\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "KreativKollektiv"
+    },
+    "Address": {
+      "S": "Grieskai 4-8"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.kreativkollektiv.com"
+    },
+    "Email": {
+      "S": "contact@kreativkollektiv.com"
+    },
+    "Phone": {
+      "S": "+43 676 717 1202"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "100 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "2"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "S": "Shared kitchenette"
+    },
+    "Seating Type": {
+      "S": "Private Office"
+    },
+    "Community Activities": {
+      "S": "Startup Pitches\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Impact Point"
+    },
+    "Address": {
+      "S": "Hauptplatz 1"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.impact-point.com"
+    },
+    "Email": {
+      "S": "contact@impact-point.com"
+    },
+    "Phone": {
+      "S": "+43 660 373 3319"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "500 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "1"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Hot Desk"
+    },
+    "Community Activities": {
+      "S": "Startup Pitches\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "SmartDesk"
+    },
+    "Address": {
+      "S": "Herrengasse 16"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.smartdesk.com"
+    },
+    "Email": {
+      "S": "contact@smartdesk.com"
+    },
+    "Phone": {
+      "S": "+43 680 907 3284"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "100 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "2"
+    },
+    "Opening Hours": {
+      "S": "00:00-23:59"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Flexible Seating"
+    },
+    "Community Activities": {
+      "S": "None\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Freiraum Graz"
+    },
+    "Address": {
+      "S": "Jakominiplatz 1"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.freiraum-graz.com"
+    },
+    "Email": {
+      "S": "contact@freiraum-graz.com"
+    },
+    "Phone": {
+      "S": "+43 660 344 5656"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "250 Mbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "Mon–Sat 09:00–20:00"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Hot Desk"
+    },
+    "Community Activities": {
+      "S": "Startup Pitches\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "The Workery"
+    },
+    "Address": {
+      "S": "Kaiser-Josef-Platz 10"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.the-workery.com"
+    },
+    "Email": {
+      "S": "contact@the-workery.com"
+    },
+    "Phone": {
+      "S": "+43 664 206 1690"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "1 Gbps"
+    },
+    "Meeting Rooms": {
+      "S": "Available on request"
+    },
+    "Opening Hours": {
+      "S": "Mon–Fri 08:00–18:00"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "Workshops\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "CoLab Graz"
+    },
+    "Address": {
+      "S": "Klosterwiesgasse 2"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.colab-graz.com"
+    },
+    "Email": {
+      "S": "contact@colab-graz.com"
+    },
+    "Phone": {
+      "S": "+43 678 398 0933"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "500 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "3"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "Startup Pitches\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Wirkraum"
+    },
+    "Address": {
+      "S": "Körösistraße 15"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.wirkraum.com"
+    },
+    "Email": {
+      "S": "contact@wirkraum.com"
+    },
+    "Phone": {
+      "S": "+43 676 272 5276"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "1 Gbps"
+    },
+    "Meeting Rooms": {
+      "N": "3"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "BOOL": false
+    },
+    "Seating Type": {
+      "S": "Private Office"
+    },
+    "Community Activities": {
+      "S": "None\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "NextDesk"
+    },
+    "Address": {
+      "S": "Lendplatz 36"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.nextdesk.com"
+    },
+    "Email": {
+      "S": "contact@nextdesk.com"
+    },
+    "Phone": {
+      "S": "+43 678 720 6315"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "500 Mbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "None\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Focus Factory"
+    },
+    "Address": {
+      "S": "Leonhardstraße 82"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.focus-factory.com"
+    },
+    "Email": {
+      "S": "contact@focus-factory.com"
+    },
+    "Phone": {
+      "S": "+43 660 789 9305"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "250 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "2"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "BOOL": false
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "Networking Events\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "The Grid"
+    },
+    "Address": {
+      "S": "Mariahilferstraße 24"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.the-grid.com"
+    },
+    "Email": {
+      "S": "contact@the-grid.com"
+    },
+    "Phone": {
+      "S": "+43 678 802 7308"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "500 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "3"
+    },
+    "Opening Hours": {
+      "S": "Mon–Fri 08:00–18:00"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Flexible Seating"
+    },
+    "Community Activities": {
+      "S": "Lunch & Learns\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "BaseCamp"
+    },
+    "Address": {
+      "S": "Neutorgasse 46"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.basecamp.com"
+    },
+    "Email": {
+      "S": "contact@basecamp.com"
+    },
+    "Phone": {
+      "S": "+43 678 701 0405"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "1 Gbps"
+    },
+    "Meeting Rooms": {
+      "N": "3"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "Lunch & Learns\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Workspace West"
+    },
+    "Address": {
+      "S": "Niesenbergergasse 15"
+    },
+    "PLZ": {
+      "N": "8020"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.workspace-west.com"
+    },
+    "Email": {
+      "S": "contact@workspace-west.com"
+    },
+    "Phone": {
+      "S": "+43 677 635 2997"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "1 Gbps"
+    },
+    "Meeting Rooms": {
+      "N": "3"
+    },
+    "Opening Hours": {
+      "S": "Mon–Sat 09:00–20:00"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Private Office"
+    },
+    "Community Activities": {
+      "S": "Networking Events\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Nomad Hub"
+    },
+    "Address": {
+      "S": "Petersgasse 10"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.nomad-hub.com"
+    },
+    "Email": {
+      "S": "contact@nomad-hub.com"
+    },
+    "Phone": {
+      "S": "+43 677 078 0094"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "500 Mbps"
+    },
+    "Meeting Rooms": {
+      "S": "Available on request"
+    },
+    "Opening Hours": {
+      "S": "00:00-23:59"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Private Office"
+    },
+    "Community Activities": {
+      "S": "Startup Pitches\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "SharedSpace"
+    },
+    "Address": {
+      "S": "Rechbauerstraße 12"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.sharedspace.com"
+    },
+    "Email": {
+      "S": "contact@sharedspace.com"
+    },
+    "Phone": {
+      "S": "+43 680 016 2758"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "100 Mbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "Mon–Fri 08:00–18:00"
+    },
+    "Kitchen": {
+      "S": "Shared kitchenette"
+    },
+    "Seating Type": {
+      "S": "Flexible Seating"
+    },
+    "Community Activities": {
+      "S": "Startup Pitches\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Cloud Nine"
+    },
+    "Address": {
+      "S": "Riesplatz 1"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.cloud-nine.com"
+    },
+    "Email": {
+      "S": "contact@cloud-nine.com"
+    },
+    "Phone": {
+      "S": "+43 660 819 6994"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "1 Gbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "Mon–Fri 08:00–18:00"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Flexible Seating"
+    },
+    "Community Activities": {
+      "S": "Lunch & Learns\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "The Commons"
+    },
+    "Address": {
+      "S": "Sackstraße 17"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.the-commons.com"
+    },
+    "Email": {
+      "S": "contact@the-commons.com"
+    },
+    "Phone": {
+      "S": "+43 680 424 3476"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "250 Mbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "Lunch & Learns\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Homebase Graz"
+    },
+    "Address": {
+      "S": "Schmiedgasse 20"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.homebase-graz.com"
+    },
+    "Email": {
+      "S": "contact@homebase-graz.com"
+    },
+    "Phone": {
+      "S": "+43 660 336 6650"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "500 Mbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "00:00-23:59"
+    },
+    "Kitchen": {
+      "S": "Shared kitchenette"
+    },
+    "Seating Type": {
+      "S": "Hot Desk"
+    },
+    "Community Activities": {
+      "S": "Lunch & Learns\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Launchpad"
+    },
+    "Address": {
+      "S": "Schubertstraße 6a"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.launchpad.com"
+    },
+    "Email": {
+      "S": "contact@launchpad.com"
+    },
+    "Phone": {
+      "S": "+43 680 956 5322"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "500 Mbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "Mon–Fri 08:00–18:00"
+    },
+    "Kitchen": {
+      "S": "Shared kitchenette"
+    },
+    "Seating Type": {
+      "S": "Hot Desk"
+    },
+    "Community Activities": {
+      "S": "Startup Pitches\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "StudioX"
+    },
+    "Address": {
+      "S": "Sporgasse 22"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.studiox.com"
+    },
+    "Email": {
+      "S": "contact@studiox.com"
+    },
+    "Phone": {
+      "S": "+43 660 917 5806"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "500 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "3"
+    },
+    "Opening Hours": {
+      "S": "Mon–Fri 08:00–18:00"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Private Office"
+    },
+    "Community Activities": {
+      "S": "None\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Evolve Graz"
+    },
+    "Address": {
+      "S": "Theodor-Körner-Straße 44"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.evolve-graz.com"
+    },
+    "Email": {
+      "S": "contact@evolve-graz.com"
+    },
+    "Phone": {
+      "S": "+43 678 353 2381"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "1 Gbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "Mon–Fri 08:00–18:00"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Flexible Seating"
+    },
+    "Community Activities": {
+      "S": "None\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Urban Desk"
+    },
+    "Address": {
+      "S": "Triester Straße 391"
+    },
+    "PLZ": {
+      "N": "8055"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.urban-desk.com"
+    },
+    "Email": {
+      "S": "contact@urban-desk.com"
+    },
+    "Phone": {
+      "S": "+43 678 546 7685"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "250 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "1"
+    },
+    "Opening Hours": {
+      "S": "Mon–Sat 09:00–20:00"
+    },
+    "Kitchen": {
+      "BOOL": false
+    },
+    "Seating Type": {
+      "S": "Hot Desk"
+    },
+    "Community Activities": {
+      "S": "Networking Events\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "IdeaWorks"
+    },
+    "Address": {
+      "S": "Universitätsplatz 3"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.ideaworks.com"
+    },
+    "Email": {
+      "S": "contact@ideaworks.com"
+    },
+    "Phone": {
+      "S": "+43 676 337 1887"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "250 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "1"
+    },
+    "Opening Hours": {
+      "S": "Flexible"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Flexible Seating"
+    },
+    "Community Activities": {
+      "S": "None\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "ProWork"
+    },
+    "Address": {
+      "S": "Wickenburggasse 26"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.prowork.com"
+    },
+    "Email": {
+      "S": "contact@prowork.com"
+    },
+    "Phone": {
+      "S": "+43 677 826 1255"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": false
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "250 Mbps"
+    },
+    "Meeting Rooms": {
+      "N": "3"
+    },
+    "Opening Hours": {
+      "S": "Mon–Sat 09:00–20:00"
+    },
+    "Kitchen": {
+      "BOOL": true
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "None\r"
+    }
+  },
+  {
+    "Category": {
+      "S": "Co-Working"
+    },
+    "Name": {
+      "S": "Office & Co."
+    },
+    "Address": {
+      "S": "Zinzendorfgasse 20"
+    },
+    "PLZ": {
+      "N": "8010"
+    },
+    "City": {
+      "S": "Graz"
+    },
+    "Website": {
+      "S": "https://www.officeco.com"
+    },
+    "Email": {
+      "S": "contact@officeco.com"
+    },
+    "Phone": {
+      "S": "+43 678 386 2281"
+    },
+    "Description": {
+      "NULL": true
+    },
+    "Takeaway/Delivery": {
+      "NULL": true
+    },
+    "Pet Friendly": {
+      "BOOL": true
+    },
+    "Trainers Available": {
+      "NULL": true
+    },
+    "Classes Offered": {
+      "NULL": true
+    },
+    "Free Trial": {
+      "NULL": true
+    },
+    "Membership Required": {
+      "NULL": true
+    },
+    "Sauna/Wellness": {
+      "NULL": true
+    },
+    "Equipment Variety": {
+      "NULL": true
+    },
+    "Personal Training": {
+      "NULL": true
+    },
+    "Childcare On-Site": {
+      "NULL": true
+    },
+    "Internet Speed": {
+      "S": "1 Gbps"
+    },
+    "Meeting Rooms": {
+      "S": "None"
+    },
+    "Opening Hours": {
+      "S": "00:00-23:59"
+    },
+    "Kitchen": {
+      "S": "Café on-site"
+    },
+    "Seating Type": {
+      "S": "Dedicated Desk"
+    },
+    "Community Activities": {
+      "S": "Networking Events"
+    }
+  }
+]
